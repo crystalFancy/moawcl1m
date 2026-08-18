@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Forbidden Clouds | I. The Memory</title><link rel="stylesheet" href="shared.css"></head>
+<body><main class="game"><section class="room">
+<div id="startScreen" class="start-screen">
+  <div class="start-cloud cloud"><div class="cloud-base"></div></div>
+  <div class="start-content">
+    <div class="start-kicker">A forgotten place remembers you.</div>
+    <h1>The Forbidden Clouds:<br><span>Memories of A white cloud</span></h1>
+    <p class="start-mystery">Some memories do not belong to the past.<br>Some clouds carry the story that was meant to be remembered.<br><em>Look carefully. The smallest things may show you the way.</em></p>
+    <button id="startButton" class="start-button">Start</button>
+  </div>
+</div><div class="scene">
+<div class="scene-art"><img class="scene-bg" src="assets/level1/room-bg.svg" alt="Old mysterious room"></div>
+<div class="scene-props">
+  <div class="cloud" id="cloud"><div class="cloud-base"></div></div>
+  <button class="hotspot prop" data-o="calendar" style="left:40%;bottom:27%;width:11%;height:12%"><img src="assets/level1/calendar.svg" alt="August 1993 calendar"></button>
+  <button class="hotspot prop" data-o="clock" style="left:46%;top:32%;width:12%;height:24%"><img src="assets/level1/clock.svg" alt="Old wall clock stopped at 8:21"></button>
+  <button class="hotspot prop photo-prop" data-o="photo" style="left:54%;bottom:35%;width:9%;height:7%"></button>
+  <button class="hotspot prop" data-o="drawer" style="left:44%;bottom:15%;width:22%;height:7%"><img src="assets/level1/drawer.svg" alt="Old wooden drawer"></button>
+  <button class="hotspot prop" data-o="window" style="left:7%;top:27%;width:24%;height:33%"><img src="assets/level1/window.svg" alt="Old window with a crow"></button>
+  <button class="hotspot prop" data-o="notebook" style="left:61%;bottom:35%;width:8%;height:7%"><img src="assets/level1/notebook.svg" alt="Worn notebook"></button>
+</div>
+</div>
+<div class="grain"></div><div class="vignette"></div>
+<div class="ui"><div class="title">The Forbidden Clouds</div><div class="chapter">I. The Memory</div></div>
+<div id="inventory" class="inventory"></div><div id="message" class="message"></div><div id="inspect" class="inspect"></div>
+<div id="ending" class="ending"></div>
+</section></main><script src="./game.js"></script></body></html>
